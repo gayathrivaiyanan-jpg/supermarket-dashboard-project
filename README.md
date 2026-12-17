@@ -34,6 +34,10 @@ Developed an interactive dashboard to analyze supermarket sales performance and 
 
 ## 7. Author
 Aspiring Data Analysis
+## Dashboard Preview
+
+![Supermarket Dashboard](./Screenshot%202026-12-11%20183619.png)
+
 
 Aspiring Data Analyst
 
