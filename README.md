@@ -39,5 +39,4 @@ Aspiring Data Analysis
 ![Supermarket Dashboard](./Screenshot%202026-12-11%20183619.png)
 
 
-Aspiring Data Analyst
 
